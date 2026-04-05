@@ -1,0 +1,31 @@
+# Living Archive: Task Checklist
+
+- [x] **Phase 1: Schema Normalization & FTS**
+  - [x] Add `FULLTEXT` index to `Books` for optimized search.
+  - [x] Add basic analytical `CHECK` constraints on `Transactions`.
+  - [x] Test Java `BookDAO` search string behavior to ensure no crashes.
+- [x] **Phase 2: Procedures & Functions (Core Logic)**
+  - [x] Create `fn_CalculateFine` user-defined function.
+  - [x] Create `sp_IssueBook` procedure with ACID transactions.
+  - [x] Create `sp_ReturnBook` procedure.
+  - [x] Refactor Java `TransactionDAO.java` to call `sp_IssueBook` instead of executing raw logic. 
+  - [x] Verify Book Issuing on Web UI.
+- [x] **Phase 3: Event Handlers (Triggers)**
+  - [x] Create `trg_AfterBookIssue` and `trg_AfterBookReturn` stock synchronization.
+  - [x] Remove manual quantity update code from Java `BookDAO`/`TransactionDAO`.
+  - [x] Verify Book Stock updates instantly on Web UI after Issuing/Returning.
+  - [x] Create `AuditLog` table and `trg_AuditUsers` trigger.
+- [x] **Phase 4: Advanced Views & CTEs**
+  - [x] Create `vw_OverdueBooks`.
+  - [x] Create `vw_CategoryPopularity` with CTEs.
+  - [x] Refactor Admin Dashboard JSP or Servlet to read from these views for reports.
+  - [x] Verify Dashboard UI loads correctly.
+- [x] **Phase 5: Deep Automation (Events & Cursors)**
+  - [x] Enable MySQL Event Scheduler.
+  - [x] Create `evt_DailyFineUpdater` to auto-calculate fines overnight.
+  - [x] Create `sp_GenerateMonthlyReport` using Cursors.
+  - [x] Verify via MySQL console that the cursor output is formatted correctly.
+- [x] **Phase 6: Roles & DCL (Security)**
+  - [x] Define custom MySQL users (`lib_admin_user`, `lib_app_user`).
+  - [x] Update Java `DBConnection.java` to use the new `lib_app_user` credential.
+  - [x] Verify database connection remains healthy and application is operational.

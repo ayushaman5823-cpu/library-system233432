@@ -1,0 +1,14 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.library:library-backend >---------------------
+[INFO] Building library-backend 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- exec:3.1.0:java (default-cli) @ library-backend ---
+Configuring app with basedir: C:\Users\ayush\library\backend\.\src\main\webapp
+Mapped /api/auth/*, /api/books, /api/users, /api/transactions
+Starting backend at http://localhost:8081/library-backend
+Terminate batch job (Y/N)? 
+rminate batch job (Y/N)? 

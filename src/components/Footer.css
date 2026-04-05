@@ -1,0 +1,39 @@
+.footer {
+  background-color: var(--surface-container-highest);
+  padding: 3rem 0;
+  margin-top: 4rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--on-surface);
+  margin-bottom: 0.5rem;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+}
+
+.footer-right {
+  display: flex;
+  gap: 2rem;
+}
+
+.footer-right a {
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+  transition: color 0.2s ease;
+}
+
+.footer-right a:hover {
+  color: var(--primary);
+}

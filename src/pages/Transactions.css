@@ -1,0 +1,109 @@
+.transaction-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  background: var(--surface-container-low);
+  padding: 0.25rem;
+  border-radius: var(--roundness-md);
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: var(--surface-container-lowest);
+  color: var(--on-surface);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.type-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.type-indicator.issue {
+  background-color: var(--primary-container);
+  color: var(--on-primary-fixed-variant);
+}
+
+.type-indicator.return {
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+}
+
+.date-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.due-date {
+  font-size: 0.75rem;
+  color: var(--error);
+  font-weight: 600;
+}
+
+.fine-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  color: var(--on-surface);
+  background: var(--surface-container-low);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+/* Return Fine Calculation Box */
+.fine-calculation-box {
+  background-color: #fafbfc;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--roundness-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.fine-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+}
+
+.fine-divider {
+  height: 1px;
+  background-color: var(--outline-variant);
+  opacity: 0.5;
+  margin: 0.5rem 0;
+}
+
+.fine-row.total {
+  font-size: 1rem;
+  color: var(--on-surface);
+}
+
+.fine-amount {
+  color: var(--error);
+  font-size: 1.25rem;
+}

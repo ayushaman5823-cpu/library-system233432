@@ -1,0 +1,68 @@
+.header {
+  width: 100%;
+  padding: var(--spacing-6) 0;
+  background-color: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-headline);
+  font-size: 1.25rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.login-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.get-started-btn {
+  background: var(--primary-gradient);
+  color: var(--on-primary);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--roundness-full);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(151, 32, 171, 0.2);
+}
+
+.get-started-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}

@@ -1,0 +1,161 @@
+.dashboard-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.dashboard-header {
+  margin-bottom: 0.5rem;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-family: var(--font-headline);
+  color: var(--on-surface);
+  margin-bottom: 0.25rem;
+}
+
+.page-subtitle {
+  color: var(--on-surface-variant);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.metric-card {
+  background-color: var(--surface-container-lowest);
+  padding: 1.5rem;
+  border-radius: var(--roundness-xl);
+  box-shadow: 0 4px 12px rgba(44, 47, 48, 0.04);
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.metric-title {
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+  font-weight: 600;
+}
+
+.metric-icon {
+  color: var(--primary);
+  background: var(--surface-container-low);
+  padding: 0.5rem;
+  border-radius: 8px;
+  display: flex;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-family: var(--font-headline);
+  font-weight: 700;
+  color: var(--on-surface);
+  margin-bottom: 0.5rem;
+}
+
+.metric-trend {
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+}
+
+.metric-trend.positive {
+  color: #2E5E4E; /* A calm green */
+}
+
+/* Dashboard Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.recent-activity-card {
+  background-color: var(--surface-container-lowest);
+  border-radius: var(--roundness-xl);
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(44, 47, 48, 0.04);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.card-header h3 {
+  font-size: 1.25rem;
+}
+
+.view-all-btn {
+  background: none;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.activity-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--surface-container-low);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.activity-indicator.active { background-color: var(--primary); }
+.activity-indicator.completed { background-color: #2E5E4E; }
+.activity-indicator.error { background-color: var(--error, #b41340); }
+
+.activity-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.activity-text {
+  font-size: 0.95rem;
+  color: var(--on-surface);
+}
+
+.activity-time {
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.placeholder-page {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: var(--on-surface-variant);
+}
